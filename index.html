@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Money Manager & Split Expenses</title>
+<style>
+  :root{
+    --bg:#F9F8F3;
+    --surface:#FFFFFF;
+    --ink:#232017;
+    --ink-soft:#5B5646;
+    --border:#E6E1D3;
+    --accent:#0F6E5C;
+    --accent-soft:#E4F1EC;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#181712;
+      --surface:#211F19;
+      --ink:#F1EEE4;
+      --ink-soft:#B7B09B;
+      --border:#37342A;
+      --accent:#4FD8B8;
+      --accent-soft:#1C3A33;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#181712;
+    --surface:#211F19;
+    --ink:#F1EEE4;
+    --ink-soft:#B7B09B;
+    --border:#37342A;
+    --accent:#4FD8B8;
+    --accent-soft:#1C3A33;
+  }
+
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Source Sans 3","Inter",-apple-system,BlinkMacSystemFont,sans-serif;
+    padding-inline:20px;
+    padding-block:56px;
+    line-height:1.6;
+  }
+  h1,h2{
+    font-family:"Source Serif 4","Georgia",serif;
+    text-wrap:balance;
+    color:var(--ink);
+  }
+  .wrap{
+    max-width:680px;
+    margin-inline:auto;
+  }
+  header{
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+    margin-bottom:8px;
+    padding-bottom:28px;
+    border-bottom:1px solid var(--border);
+  }
+  .eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    font-size:12px;
+    font-weight:600;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    color:var(--accent);
+  }
+  .eyebrow::before{
+    content:"";
+    width:7px;height:7px;border-radius:50%;
+    background:var(--accent);
+    display:inline-block;
+  }
+  h1{
+    font-size:clamp(28px,5vw,38px);
+    margin:4px 0 2px;
+    font-weight:600;
+  }
+  .sub{
+    color:var(--ink-soft);
+    font-size:15px;
+  }
+  nav.toc{
+    margin:28px 0 40px;
+    padding:18px 20px;
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:10px;
+  }
+  nav.toc p{
+    margin:0 0 10px;
+    font-size:12px;
+    font-weight:600;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+  }
+  nav.toc ol{
+    margin:0;
+    padding-left:20px;
+    columns:2;
+    column-gap:24px;
+    font-size:14px;
+  }
+  nav.toc li{margin-bottom:6px;break-inside:avoid;}
+  nav.toc a{color:var(--ink);text-decoration:none;}
+  nav.toc a:hover{color:var(--accent);}
+
+  section{
+    padding-block:26px;
+    border-bottom:1px solid var(--border);
+  }
+  section:last-of-type{border-bottom:none;}
+  h2{
+    font-size:20px;
+    margin:0 0 12px;
+    display:flex;
+    align-items:baseline;
+    gap:10px;
+  }
+  h2 .num{
+    font-family:"Source Sans 3",sans-serif;
+    font-variant-numeric:tabular-nums;
+    color:var(--accent);
+    font-size:14px;
+    font-weight:700;
+  }
+  p{margin:0 0 14px;max-width:65ch;}
+  p:last-child{margin-bottom:0;}
+  ul{margin:0 0 14px;padding-left:20px;max-width:65ch;}
+  li{margin-bottom:8px;}
+  li:last-child{margin-bottom:0;}
+  strong{color:var(--ink);}
+  a{color:var(--accent);}
+
+  .card{
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:10px;
+    padding:16px 18px;
+    margin:0 0 14px;
+  }
+  .card-title{
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:.05em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+    margin-bottom:6px;
+  }
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:12px;
+  }
+  .pill{
+    display:inline-block;
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:.04em;
+    text-transform:uppercase;
+    padding:3px 9px;
+    border-radius:999px;
+    background:var(--accent-soft);
+    color:var(--accent);
+    margin-bottom:8px;
+  }
+  footer{
+    padding-top:28px;
+    color:var(--ink-soft);
+    font-size:13px;
+  }
+  code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size:.92em;
+    background:var(--accent-soft);
+    color:var(--accent);
+    padding:1px 6px;
+    border-radius:5px;
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header>
+    <span class="eyebrow">Privacy Policy</span>
+    <h1>Money Manager &amp; Split Expenses</h1>
+    <p class="sub">Effective 18 September 2026 · Applies to the Android app and its web (PWA) build</p>
+  </header>
+
+  <nav class="toc" aria-label="Table of contents">
+    <p>On this page</p>
+    <ol>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#local-data">Data stored on your device</a></li>
+      <li><a href="#crash-reports">Crash reports (opt-in)</a></li>
+      <li><a href="#ads">Advertising</a></li>
+      <li><a href="#not-collected">What we don't collect</a></li>
+      <li><a href="#sharing">Data sharing</a></li>
+      <li><a href="#deletion">Deleting your data</a></li>
+      <li><a href="#children">Children's privacy</a></li>
+      <li><a href="#changes">Changes to this policy</a></li>
+      <li><a href="#contact">Contact us</a></li>
+    </ol>
+  </nav>
+
+  <section id="overview">
+    <h2><span class="num">01</span>Overview</h2>
+    <p><strong>Money Manager &amp; Split Expenses</strong> is built to work fully offline. There is no account system and no backend server that stores your information — the app's two tools, <strong>Split Expense</strong> (group expense splitting) and <strong>My Money</strong> (personal finance tracking), both save everything directly on your device.</p>
+    <p>This page explains the few places data leaves that boundary: opt-in crash reporting, and the advertising SDK used to keep the app free.</p>
+  </section>
+
+  <section id="local-data">
+    <h2><span class="num">02</span>Data stored on your device</h2>
+    <p>When you use the app, the following is saved locally in your device's app storage (a local database, not a server):</p>
+    <ul>
+      <li>The name and email you enter at sign-in — this is a local profile only; it is never verified, transmitted, or checked against any account system.</li>
+      <li>Groups, members, expenses, and settlements you create in Split Expense.</li>
+      <li>Accounts, transactions, budgets, and any bank-statement CSV you import into My Money.</li>
+    </ul>
+    <p>None of this ever leaves your device unless you export it yourself (for example, a CSV export you choose to share). Uninstalling the app, or using <strong>Settings → Privacy → Delete local data</strong> inside the app, permanently erases it.</p>
+  </section>
+
+  <section id="crash-reports">
+    <h2><span class="num">03</span>Crash reports <span class="pill">Off by default</span></h2>
+    <p>If you turn on <strong>Settings → Privacy → Crash reporting</strong>, the app sends anonymous technical crash and error reports to Firebase Crashlytics, a Google service, so we can find and fix bugs.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="card-title">What's included</div>
+        A fixed error code, the screen you were on, and basic device/OS information.
+      </div>
+      <div class="card">
+        <div class="card-title">What's never included</div>
+        Your expenses, transactions, balances, account details, or any group, member, or budget names.
+      </div>
+    </div>
+    <p>The app's crash-reporting code only ever accepts a small, fixed list of technical codes — it has no way to attach anything you typed into the app, even by accident.</p>
+  </section>
+
+  <section id="ads">
+    <h2><span class="num">04</span>Advertising</h2>
+    <p>The app shows banner ads served by <strong>Google AdMob</strong> to help keep it free. AdMob may collect your device's advertising identifier and other technical data to deliver and measure ads, under Google's own <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">privacy policy</a>. We don't control what AdMob collects on its side, and this app never combines AdMob data with anything you've entered.</p>
+  </section>
+
+  <section id="not-collected">
+    <h2><span class="num">05</span>What we don't collect</h2>
+    <p>We do not collect or store, on any server: your real name, email, phone number, financial account numbers, or the contents of any expense, transaction, or budget. We don't sell data, and there is no analytics SDK in this app beyond the opt-in crash reporting and the advertising SDK described above.</p>
+  </section>
+
+  <section id="sharing">
+    <h2><span class="num">06</span>Data sharing</h2>
+    <p>We don't share your data with anyone, because we don't have it — it lives only on your device. The two exceptions above (Crashlytics, AdMob) are Google services that operate under their own privacy terms and receive only the limited, non-financial information described in those sections.</p>
+  </section>
+
+  <section id="deletion">
+    <h2><span class="num">07</span>Deleting your data</h2>
+    <p>Since there's no account or server-side copy of your data, deletion happens on your device:</p>
+    <ul>
+      <li>Open <strong>Settings → Privacy → Delete local data</strong> inside the app to erase everything immediately, or</li>
+      <li>Uninstall the app, which removes its entire local database.</li>
+    </ul>
+    <p>If you'd like a previously-submitted crash report removed from Firebase, email us at <a href="mailto:sakthi1993v@gmail.com">sakthi1993v@gmail.com</a> and we'll help.</p>
+  </section>
+
+  <section id="children">
+    <h2><span class="num">08</span>Children's privacy</h2>
+    <p>This app is not directed at children under 13, and we do not knowingly collect information from them.</p>
+  </section>
+
+  <section id="changes">
+    <h2><span class="num">09</span>Changes to this policy</h2>
+    <p>We may update this page as the app changes. The effective date at the top will always reflect the latest revision.</p>
+  </section>
+
+  <section id="contact">
+    <h2><span class="num">10</span>Contact us</h2>
+    <p>Questions about this policy or your data? Email <a href="mailto:sakthi1993v@gmail.com">sakthi1993v@gmail.com</a>.</p>
+  </section>
+
+  <footer>
+    Money Manager &amp; Split Expenses — Android package <code>app.moneymanager.mobile</code>
+  </footer>
+</div>
+</body>
+</html>
