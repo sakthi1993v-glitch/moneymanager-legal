@@ -191,96 +191,76 @@
   <header>
     <span class="eyebrow">Privacy Policy</span>
     <h1>Money Manager &amp; Split Expenses</h1>
-    <p class="sub">Effective 18 September 2026 · Applies to the Android app and its web (PWA) build</p>
+    <p class="sub">Effective 5 December 2026 · Applies to the Android app and its web (PWA) build</p>
   </header>
 
   <nav class="toc" aria-label="Table of contents">
     <p>On this page</p>
     <ol>
       <li><a href="#overview">Overview</a></li>
-      <li><a href="#local-data">Data stored on your device</a></li>
-      <li><a href="#crash-reports">Crash reports (opt-in)</a></li>
+      <li><a href="#local-data">Information stored on your device</a></li>
+      <li><a href="#shared-accounts">Shared accounts and email sign-in</a></li>
+      <li><a href="#crash-reports">Crash reports</a></li>
       <li><a href="#ads">Advertising</a></li>
-      <li><a href="#not-collected">What we don't collect</a></li>
-      <li><a href="#sharing">Data sharing</a></li>
-      <li><a href="#deletion">Deleting your data</a></li>
-      <li><a href="#children">Children's privacy</a></li>
-      <li><a href="#changes">Changes to this policy</a></li>
-      <li><a href="#contact">Contact us</a></li>
+      <li><a href="#sharing">How information is shared</a></li>
+      <li><a href="#deletion">Deleting information</a></li>
+      <li><a href="#children">Children</a></li>
+      <li><a href="#changes">Changes</a></li>
+      <li><a href="#contact">Contact</a></li>
     </ol>
   </nav>
 
   <section id="overview">
     <h2><span class="num">01</span>Overview</h2>
-    <p><strong>Money Manager &amp; Split Expenses</strong> is built to work fully offline. There is no account system and no backend server that stores your information — the app's two tools, <strong>Split Expense</strong> (group expense splitting) and <strong>My Money</strong> (personal finance tracking), both save everything directly on your device.</p>
-    <p>This page explains the few places data leaves that boundary: opt-in crash reporting, and the advertising SDK used to keep the app free.</p>
+    <p>Money Manager &amp; Split Expenses helps you record personal finances, split group expenses, and manage business partner accounts. Personal finance and device-only accounts are stored on your device. If you choose a shared group or shared business account, that account uses Supabase to let its members see and update the same records. The app does not move money or connect to your bank.</p>
   </section>
 
   <section id="local-data">
-    <h2><span class="num">02</span>Data stored on your device</h2>
-    <p>When you use the app, the following is saved locally in your device's app storage (a local database, not a server):</p>
-    <ul>
-      <li>The name and email you enter at sign-in — this is a local profile only; it is never verified, transmitted, or checked against any account system.</li>
-      <li>Groups, members, expenses, and settlements you create in Split Expense.</li>
-      <li>Accounts, transactions, budgets, and any bank-statement CSV you import into My Money.</li>
-    </ul>
-    <p>None of this ever leaves your device unless you export it yourself (for example, a CSV export you choose to share). Uninstalling the app, or using <strong>Settings → Privacy → Delete local data</strong> inside the app, permanently erases it.</p>
+    <h2><span class="num">02</span>Information stored on your device</h2>
+    <p>The local profile name and email you enter, device-only groups and business accounts, members, expenses, settlements, personal accounts, transactions, budgets, and imported bank-statement CSV data are stored in the app's local database. Entering an email for a local profile does not verify it or create a cloud account. These device-only records are not automatically uploaded when you start using shared accounts. You can choose to copy a device group into a shared group; the original remains on your device.</p>
+  </section>
+
+  <section id="shared-accounts">
+    <h2><span class="num">03</span>Shared accounts and email sign-in</h2>
+    <p>Shared groups and shared business accounts use Supabase authentication and database services. You may join a shared group as a guest using a member code. Adding a verified email is optional for guests and can help recover access if you change or clear your device. You may also sign in using an email link. Supabase processes the email address and authentication information needed to provide that sign-in.</p>
+    <p>The shared service stores group and account names, member names and roles, invitations or join requests, expenses, amounts, splits, settlements, business investments, income, spending limits, profit shares, changes and activity history, along with identifiers and timestamps needed to keep these records synchronized. People who are approved members of a shared account can see its account details and relevant history. The creator reviews requests to join. Share member codes only with people you trust.</p>
   </section>
 
   <section id="crash-reports">
-    <h2><span class="num">03</span>Crash reports <span class="pill">Off by default</span></h2>
-    <p>If you turn on <strong>Settings → Privacy → Crash reporting</strong>, the app sends anonymous technical crash and error reports to Firebase Crashlytics, a Google service, so we can find and fix bugs.</p>
-    <div class="grid">
-      <div class="card">
-        <div class="card-title">What's included</div>
-        A fixed error code, the screen you were on, and basic device/OS information.
-      </div>
-      <div class="card">
-        <div class="card-title">What's never included</div>
-        Your expenses, transactions, balances, account details, or any group, member, or budget names.
-      </div>
-    </div>
-    <p>The app's crash-reporting code only ever accepts a small, fixed list of technical codes — it has no way to attach anything you typed into the app, even by accident.</p>
+    <h2><span class="num">04</span>Crash reports</h2>
+    <p>If you enable crash reporting in Settings, Firebase Crashlytics may receive technical error codes, app version, screen or feature identifiers, and device or operating-system information to help us fix problems. The app's crash-reporting code does not intentionally attach expense amounts, balances, bank data, account names, or notes. You can turn crash reporting off in Settings.</p>
   </section>
 
   <section id="ads">
-    <h2><span class="num">04</span>Advertising</h2>
-    <p>The app shows banner ads served by <strong>Google AdMob</strong> to help keep it free. AdMob may collect your device's advertising identifier and other technical data to deliver and measure ads, under Google's own <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">privacy policy</a>. We don't control what AdMob collects on its side, and this app never combines AdMob data with anything you've entered.</p>
-  </section>
-
-  <section id="not-collected">
-    <h2><span class="num">05</span>What we don't collect</h2>
-    <p>We do not collect or store, on any server: your real name, email, phone number, financial account numbers, or the contents of any expense, transaction, or budget. We don't sell data, and there is no analytics SDK in this app beyond the opt-in crash reporting and the advertising SDK described above.</p>
+    <h2><span class="num">05</span>Advertising</h2>
+    <p>The Android app includes Google AdMob for banner ads. AdMob may process an advertising identifier and other device information according to <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a>. The app does not combine the personal finance records you enter with AdMob data. Ad availability can vary by build and configuration.</p>
   </section>
 
   <section id="sharing">
-    <h2><span class="num">06</span>Data sharing</h2>
-    <p>We don't share your data with anyone, because we don't have it — it lives only on your device. The two exceptions above (Crashlytics, AdMob) are Google services that operate under their own privacy terms and receive only the limited, non-financial information described in those sections.</p>
+    <h2><span class="num">06</span>How information is shared</h2>
+    <p>Device-only records stay on your device unless you choose to export or copy them. Shared account records are sent to Supabase and made available to approved members of that account so they can collaborate. Firebase Crashlytics and AdMob process the technical information described above when those features are used. We do not sell your account or financial records.</p>
   </section>
 
   <section id="deletion">
-    <h2><span class="num">07</span>Deleting your data</h2>
-    <p>Since there's no account or server-side copy of your data, deletion happens on your device:</p>
-    <ul>
-      <li>Open <strong>Settings → Privacy → Delete local data</strong> inside the app to erase everything immediately, or</li>
-      <li>Uninstall the app, which removes its entire local database.</li>
-    </ul>
-    <p>If you'd like a previously-submitted crash report removed from Firebase, email us at <a href="mailto:sakthi1993v@gmail.com">sakthi1993v@gmail.com</a> and we'll help.</p>
+    <h2><span class="num">07</span>Deleting information</h2>
+    <p>Settings → Privacy → Delete local data removes the app's device-only records on that device. Uninstalling the app may also remove its local database. Neither action deletes records stored in a shared Supabase account.</p>
+    <p>An account creator can request removal of a shared business account; its active partners must approve. Removing or archiving a shared group in the app hides it from normal views and is not a promise that its server records have been permanently erased. For a request to delete shared account information or an email-linked account, contact <a href="mailto:sakthi1993v@gmail.com">sakthi1993v@gmail.com</a> and identify the account. We may need to verify that the requester is entitled to act for the account and its other members. Contact us for a crash-report deletion request as well.</p>
   </section>
 
   <section id="children">
-    <h2><span class="num">08</span>Children's privacy</h2>
-    <p>This app is not directed at children under 13, and we do not knowingly collect information from them.</p>
+    <h2><span class="num">08</span>Children</h2>
+    <p>This app is not directed at children under 13. We do not knowingly ask children under 13 to create shared accounts.</p>
   </section>
 
   <section id="changes">
-    <h2><span class="num">09</span>Changes to this policy</h2>
-    <p>We may update this page as the app changes. The effective date at the top will always reflect the latest revision.</p>
+    <h2><span class="num">09</span>Changes</h2>
+    <p>We may update this policy when the app changes. The effective date above identifies the latest published version.</p>
   </section>
 
   <section id="contact">
-    <h2><span class="num">10</span>Contact us</h2>
-    <p>Questions about this policy or your data? Email <a href="mailto:sakthi1993v@gmail.com">sakthi1993v@gmail.com</a>.</p>
+    <h2><span class="num">10</span>Contact</h2>
+    <p>For privacy questions or data requests, email <a href="mailto:sakthi1993v@gmail.com">sakthi1993v@gmail.com</a>.</p>
+    <p>Android package: <code>app.moneymanager.mobile</code>.</p>
   </section>
 
   <footer>
@@ -289,3 +269,4 @@
 </div>
 </body>
 </html>
+
